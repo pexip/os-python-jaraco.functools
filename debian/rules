@@ -1,0 +1,7 @@
+#!/usr/bin/make -f
+
+export PYBUILD_NAME=jaraco.functools
+export PYBUILD_TEST_ARGS=test_functools.py
+
+%:
+	dh $@ --buildsystem pybuild --test-pytest
